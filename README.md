@@ -154,6 +154,15 @@ If the backend was already running before auth changes were made, restart it bef
 
 ## 🤝 Contributors
 
+### Namburu Sravya — [@AP24110011696](https://github.com/AP24110011696)
+- **Frontend:** React app setup, routing, login, dashboard, projects list, project details with material pie charts, project create/edit form
+- **Backend:** Express server setup, MongoDB connection, JWT authentication, role-based access, project and material tracking logic
+- **APIs:** Auth APIs (register, login, current user), project APIs (create, update, list, details, follow), material usage APIs, dashboard summary API
+
+### Sai Datta Tanakala
+- **Frontend:** Consultants page, admin portal, register page, layout and styling
+- **Backend:** Consultant model, error handling, consultant seed data
+- **APIs:** Consultant APIs (list, add), health check API, API testing
 - **Sravya Namburu** — [@AP24110011696](https://github.com/AP24110011696)
 
 ---
