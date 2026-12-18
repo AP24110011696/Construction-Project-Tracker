@@ -154,7 +154,7 @@ If the backend was already running before auth changes were made, restart it bef
 
 ## 🤝 Contributors
 
-- Abhinav Veerepalli
+- **Sravya Namburu** — [@AP24110011696](https://github.com/AP24110011696)
 
 ---
 
