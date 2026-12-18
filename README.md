@@ -163,8 +163,6 @@ If the backend was already running before auth changes were made, restart it bef
 - **Frontend:** Consultants page, admin portal, register page, layout and styling
 - **Backend:** Consultant model, error handling, consultant seed data
 - **APIs:** Consultant APIs (list, add), health check API, API testing
-- **Sravya Namburu** — [@AP24110011696](https://github.com/AP24110011696)
-
 ---
 
 <div align="center">⭐ If you found this useful, consider giving the repo a star!</div>
